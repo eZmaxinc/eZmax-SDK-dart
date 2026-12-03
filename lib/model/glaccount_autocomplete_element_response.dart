@@ -16,6 +16,7 @@ class GlaccountAutocompleteElementResponse {
     required this.pkiGlaccountID,
     required this.iGlaccountCode,
     required this.sGlaccountDescriptionX,
+    required this.eGlaccountContainertype,
     required this.bGlaccountIsactive,
   });
 
@@ -32,6 +33,8 @@ class GlaccountAutocompleteElementResponse {
   /// The Description for the Glaccount in the language of the requester
   String sGlaccountDescriptionX;
 
+  FieldEGlaccountContainertype eGlaccountContainertype;
+
   /// Whether the Glaccount is active or not
   bool bGlaccountIsactive;
 
@@ -40,6 +43,7 @@ class GlaccountAutocompleteElementResponse {
     other.pkiGlaccountID == pkiGlaccountID &&
     other.iGlaccountCode == iGlaccountCode &&
     other.sGlaccountDescriptionX == sGlaccountDescriptionX &&
+    other.eGlaccountContainertype == eGlaccountContainertype &&
     other.bGlaccountIsactive == bGlaccountIsactive;
 
   @override
@@ -48,16 +52,18 @@ class GlaccountAutocompleteElementResponse {
     (pkiGlaccountID.hashCode) +
     (iGlaccountCode.hashCode) +
     (sGlaccountDescriptionX.hashCode) +
+    (eGlaccountContainertype.hashCode) +
     (bGlaccountIsactive.hashCode);
 
   @override
-  String toString() => 'GlaccountAutocompleteElementResponse[pkiGlaccountID=$pkiGlaccountID, iGlaccountCode=$iGlaccountCode, sGlaccountDescriptionX=$sGlaccountDescriptionX, bGlaccountIsactive=$bGlaccountIsactive]';
+  String toString() => 'GlaccountAutocompleteElementResponse[pkiGlaccountID=$pkiGlaccountID, iGlaccountCode=$iGlaccountCode, sGlaccountDescriptionX=$sGlaccountDescriptionX, eGlaccountContainertype=$eGlaccountContainertype, bGlaccountIsactive=$bGlaccountIsactive]';
 
   Map<String, dynamic> toJson() {
     final json = <String, dynamic>{};
       json[r'pkiGlaccountID'] = this.pkiGlaccountID;
       json[r'iGlaccountCode'] = this.iGlaccountCode;
       json[r'sGlaccountDescriptionX'] = this.sGlaccountDescriptionX;
+      json[r'eGlaccountContainertype'] = this.eGlaccountContainertype;
       json[r'bGlaccountIsactive'] = this.bGlaccountIsactive;
     return json;
   }
@@ -79,6 +85,8 @@ class GlaccountAutocompleteElementResponse {
         assert(json[r'iGlaccountCode'] != null, 'Required key "GlaccountAutocompleteElementResponse[iGlaccountCode]" has a null value in JSON.');
         assert(json.containsKey(r'sGlaccountDescriptionX'), 'Required key "GlaccountAutocompleteElementResponse[sGlaccountDescriptionX]" is missing from JSON.');
         assert(json[r'sGlaccountDescriptionX'] != null, 'Required key "GlaccountAutocompleteElementResponse[sGlaccountDescriptionX]" has a null value in JSON.');
+        assert(json.containsKey(r'eGlaccountContainertype'), 'Required key "GlaccountAutocompleteElementResponse[eGlaccountContainertype]" is missing from JSON.');
+        assert(json[r'eGlaccountContainertype'] != null, 'Required key "GlaccountAutocompleteElementResponse[eGlaccountContainertype]" has a null value in JSON.');
         assert(json.containsKey(r'bGlaccountIsactive'), 'Required key "GlaccountAutocompleteElementResponse[bGlaccountIsactive]" is missing from JSON.');
         assert(json[r'bGlaccountIsactive'] != null, 'Required key "GlaccountAutocompleteElementResponse[bGlaccountIsactive]" has a null value in JSON.');
         return true;
@@ -88,6 +96,7 @@ class GlaccountAutocompleteElementResponse {
         pkiGlaccountID: mapValueOfType<int>(json, r'pkiGlaccountID')!,
         iGlaccountCode: mapValueOfType<int>(json, r'iGlaccountCode')!,
         sGlaccountDescriptionX: mapValueOfType<String>(json, r'sGlaccountDescriptionX')!,
+        eGlaccountContainertype: FieldEGlaccountContainertype.fromJson(json[r'eGlaccountContainertype'])!,
         bGlaccountIsactive: mapValueOfType<bool>(json, r'bGlaccountIsactive')!,
       );
     }
@@ -139,6 +148,7 @@ class GlaccountAutocompleteElementResponse {
     'pkiGlaccountID',
     'iGlaccountCode',
     'sGlaccountDescriptionX',
+    'eGlaccountContainertype',
     'bGlaccountIsactive',
   };
 }

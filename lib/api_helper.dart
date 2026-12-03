@@ -466,6 +466,9 @@ String parameterToString(dynamic value) {
   if (value is FieldEEzsigntemplatesignerRole) {
     return FieldEEzsigntemplatesignerRoleTypeTransformer().encode(value).toString();
   }
+  if (value is FieldEGlaccountContainertype) {
+    return FieldEGlaccountContainertypeTypeTransformer().encode(value).toString();
+  }
   if (value is FieldEInscriptionRemunerationinscriptorsellertype) {
     return FieldEInscriptionRemunerationinscriptorsellertypeTypeTransformer().encode(value).toString();
   }

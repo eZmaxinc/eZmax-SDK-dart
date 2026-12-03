@@ -3553,6 +3553,8 @@ class ApiClient {
           return FieldEEzsigntemplatesignerMappingTypeTransformer().decode(value);
         case 'FieldEEzsigntemplatesignerRole':
           return FieldEEzsigntemplatesignerRoleTypeTransformer().decode(value);
+        case 'FieldEGlaccountContainertype':
+          return FieldEGlaccountContainertypeTypeTransformer().decode(value);
         case 'FieldEInscriptionRemunerationinscriptorsellertype':
           return FieldEInscriptionRemunerationinscriptorsellertypeTypeTransformer().decode(value);
         case 'FieldEInscriptionRemunerationreferencetype':

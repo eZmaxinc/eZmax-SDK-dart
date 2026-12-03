@@ -1870,6 +1870,7 @@ part 'model/field_e_ezsigntemplatesignature_type.dart';
 part 'model/field_e_ezsigntemplatesignaturepaymentdetail_taxable.dart';
 part 'model/field_e_ezsigntemplatesigner_mapping.dart';
 part 'model/field_e_ezsigntemplatesigner_role.dart';
+part 'model/field_e_glaccount_containertype.dart';
 part 'model/field_e_inscription_remunerationinscriptorsellertype.dart';
 part 'model/field_e_inscription_remunerationreferencetype.dart';
 part 'model/field_e_inscription_remunerationtotaltype.dart';
